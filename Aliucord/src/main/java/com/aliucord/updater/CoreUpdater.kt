@@ -41,7 +41,7 @@ internal object CoreUpdater {
             if (data.coreVersion > SemVer.parse(BuildConfig.VERSION)) {
                 if (Constants.DISCORD_VERSION < data.discordVersion
                     || !ManagerBuild.hasKotlin(data.kotlinVersion.toString())
-                    || !ManagerBuild.hasInjector(data.kotlinVersion.toString())
+                    || !ManagerBuild.hasInjector(data.injectorVersion.toString())
                     || !ManagerBuild.hasPatches(data.patchesVersion.toString())
                 ) {
                     val notificationData = NotificationData()
